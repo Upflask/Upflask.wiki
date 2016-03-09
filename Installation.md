@@ -1,5 +1,3 @@
-#### Installation
-
 ### Requirements:
 - Python 3.5  
 - Flask  
