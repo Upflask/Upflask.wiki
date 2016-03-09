@@ -40,6 +40,8 @@ $ chmod +x server.py
 $ ./server.py
 ```
 
+***
+
 ## FAQ
 
 #### Why did you make this?  
@@ -62,6 +64,7 @@ I don't own a Mac therefore, will not.
 No but you **MUST** use `Python3` as it was created in `Python3.5`, however `Python3.4 or older` will work just fine.
 
 ***
+
 ## Troubleshooting
 
 #### Any other errors:  
