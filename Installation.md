@@ -68,7 +68,7 @@ Go ahead and use just `python`, this was created on a Debian-based machine so I 
 ## Troubleshooting
 
 #### Any other errors:  
-Check to make sure you are using Python 3.5 and not 3.4 or any older version
+Check to make sure you are using Python 3 and not any older version
 
 #### Flask module not found:
 ```bash
