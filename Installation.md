@@ -1,7 +1,6 @@
 ### Requirements:
 - Python 3  
-- Flask  
-- Flask-Cache  
+- Everything in requirements.txt 
 - Nginx  
 
 ### Optional:
@@ -27,7 +26,7 @@ $ ./server.py
 Install [python3](http://cygwin.com/packages/x86_64/python3/) and pip3
 ```bash
 $ git clone https://github.com/Upflask/Upflask
-$ pip3 install flask Flask-Cache
+$ pip3 install -r requirements.txt
 ```
 If any errno11 errors occur, rebase and try again.
 
