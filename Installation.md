@@ -77,3 +77,14 @@ $ pip3 install flask
 ```bash
 $ pip3 install Flask-Cache
 ```
+### `pip` or `pip3` don't exist?
+On Debian-based (with root):
+```bash
+$ apt-get install python3-setuptools
+```
+For other distros, find `python3-setuptools` in your package manager.
+After `setuptools` for `python3` has installed (with root):
+```bash
+$ easy_install3 pip
+```
+And pip3 has been installed.
