@@ -1,4 +1,4 @@
-#### Hello, welcome to the installation wiki for Upflask.
+#### Installation
 
 ### Requirements:
 - Python 3.5  
