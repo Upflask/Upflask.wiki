@@ -14,9 +14,7 @@
 $ git clone https://github.com/Upflask/Upflask.git
 $ pip3 install -r requirements.txt
 ```
-
-Afterwards, configure the `conf.py` file. Create **two** folders, `f/` and `file/`.
-
+Configure the `conf.py` file. Create **two** folders, `f/` and `file/`.
 ```bash
 $ chmod +x server.py
 $ ./server.py
@@ -29,8 +27,25 @@ $ git clone https://github.com/Upflask/Upflask
 $ pip3 install -r requirements.txt
 ```
 If any errno11 errors occur, rebase and try again.
+Configure the `conf.py` file. Create `f/` and `file/`.
+```bash
+$ chmod +x server.py
+$ ./server.py
+```
 
-Similar to the Linux installations, afterwards, configure the `conf.py` file. Create **two** folders, `f/` and `file/`.
+### Mac (in theory, this SHOULD work, as I do not own a Mac)
+```bash
+$ brew install python3
+```
+Download [this script](https://bootstrap.pypa.io/get-pip.py)
+```bash
+$ python3 get-pip.py
+```
+Install requirements
+```bash
+$ pip3 install -r requirements.txt
+```
+Configure 'conf.py' and create `f/` and `file/`
 ```bash
 $ chmod +x server.py
 $ ./server.py
