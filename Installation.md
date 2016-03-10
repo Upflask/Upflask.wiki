@@ -1,11 +1,30 @@
 ### Requirements:
 - Python 3
-- Everything in requirements.txt
 - Nginx
 
 ### Optional:
 - Gunicorn or uWSGI
 - Virtualenv
+
+***
+
+#### Installing Pip
+On Debian-based:
+```bash
+$ sudo apt-get install python3-pip
+```
+On Arch-based:
+```bash
+$ sudo pacman -S python-pip
+```
+On Fedora-based:
+```bash
+$ sudo dnf install python3 python3-wheel
+```
+On openSUSE-based:
+```bash
+$ sudo zypper install python3-pip python3-setuptools python3-wheel
+```
 
 ***
 
@@ -33,7 +52,7 @@ $ chmod +x server.py
 $ ./server.py
 ```
 
-### Mac (in theory, this SHOULD work, as I do not own a Mac)
+### Mac (unknown results)
 ```bash
 $ brew install python3
 ```
@@ -68,32 +87,4 @@ href="https://twitter.com/QuadPiece">QuadPiece</a> hadn't submitted the source c
 #### Why doesn't X work?
 No idea, but you can either sumbit an issue here or try asking me on my Twitter.  
 
-#### Do I have to use Python3?
-Yes.
-
 ***
-
-## Troubleshooting
-
-#### Any other errors:  
-Check to make sure you are using Python 3 and not any older version
-
-#### Flask module not found:
-```bash
-$ pip3 install flask
-```
-#### Import module flask.ext.cache not found:  
-```bash
-$ pip3 install Flask-Cache
-```
-#### `pip` or `pip3` don't exist?
-On Debian-based (with root):
-```bash
-$ apt-get install python3-setuptools
-```
-For other distros, find `python3-setuptools` in your package manager.
-After `setuptools` for `python3` has installed (with root):
-```bash
-$ easy_install3 pip
-```
-And pip3 has been installed.
