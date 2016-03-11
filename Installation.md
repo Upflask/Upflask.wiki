@@ -3,8 +3,9 @@
 - Nginx
 
 ### Optional:
-- Gunicorn or uWSGI
+- uWSGI
 - Virtualenv
+- Tmux
 
 ***
 
