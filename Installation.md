@@ -76,7 +76,7 @@ chmod +x server.py
 
 ### Windows (unknown results)
 Install [Python3](https://www.python.org/downloads/windows/)  
-Install [Git](https://git-scm.com/download/win)*note: leads directly to automatic download page*  
+Install [Git](https://git-scm.com/download/win) *note: leads directly to automatic download page*  
 Launch Git shell  
 Download Upflask and requirements
 ```bash
