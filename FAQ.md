@@ -1,5 +1,3 @@
-## FAQ
-
 #### Why did you make this?
 I used to have a PHP file uploader just called `Upload!`, but it was PHP.
 I wanted to create a clone of that uploader's functions, but in Python.  
